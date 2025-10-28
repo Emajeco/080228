@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Savoria Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="menu-page">
+    <canvas id="menu-canvas"></canvas>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Savoria</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="menu-content">
+        <section class="menu-hero">
+            <h1 class="menu-title">Our Menu</h1>
+            <p class="menu-subtitle">A symphony of flavors awaits</p>
+        </section>
+
+        <section class="menu-section">
+            <div class="menu-container">
+                <div class="menu-category">
+                    <h2 class="category-title">Appetizers</h2>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-dish="appetizer1">
+                            <div class="menu-item-content">
+                                <h3>Truffle Bruschetta</h3>
+                                <p class="menu-description">Artisan bread topped with wild mushrooms, truffle oil, and aged parmesan</p>
+                                <span class="menu-price">$18</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="appetizer2">
+                            <div class="menu-item-content">
+                                <h3>Seared Scallops</h3>
+                                <p class="menu-description">Pan-seared scallops with citrus beurre blanc and microgreens</p>
+                                <span class="menu-price">$24</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="appetizer3">
+                            <div class="menu-item-content">
+                                <h3>Caprese Salad</h3>
+                                <p class="menu-description">Fresh mozzarella, heirloom tomatoes, basil, and balsamic reduction</p>
+                                <span class="menu-price">$16</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h2 class="category-title">Main Courses</h2>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-dish="main1">
+                            <div class="menu-item-content">
+                                <h3>Filet Mignon</h3>
+                                <p class="menu-description">8oz prime beef tenderloin with roasted vegetables and red wine reduction</p>
+                                <span class="menu-price">$48</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="main2">
+                            <div class="menu-item-content">
+                                <h3>Pan-Seared Salmon</h3>
+                                <p class="menu-description">Atlantic salmon with lemon butter sauce, asparagus, and wild rice</p>
+                                <span class="menu-price">$38</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="main3">
+                            <div class="menu-item-content">
+                                <h3>Lobster Risotto</h3>
+                                <p class="menu-description">Creamy arborio rice with fresh lobster, saffron, and parmesan</p>
+                                <span class="menu-price">$42</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="main4">
+                            <div class="menu-item-content">
+                                <h3>Herb-Crusted Lamb</h3>
+                                <p class="menu-description">Rack of lamb with rosemary crust, mint jus, and roasted potatoes</p>
+                                <span class="menu-price">$52</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h2 class="category-title">Desserts</h2>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-dish="dessert1">
+                            <div class="menu-item-content">
+                                <h3>Chocolate Lava Cake</h3>
+                                <p class="menu-description">Warm chocolate cake with molten center, vanilla ice cream</p>
+                                <span class="menu-price">$14</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="dessert2">
+                            <div class="menu-item-content">
+                                <h3>Crème Brûlée</h3>
+                                <p class="menu-description">Classic vanilla custard with caramelized sugar crust</p>
+                                <span class="menu-price">$12</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="dessert3">
+                            <div class="menu-item-content">
+                                <h3>Tiramisu</h3>
+                                <p class="menu-description">Traditional Italian dessert with espresso-soaked ladyfingers</p>
+                                <span class="menu-price">$13</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h2 class="category-title">Beverages</h2>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-dish="beverage1">
+                            <div class="menu-item-content">
+                                <h3>House Wine Selection</h3>
+                                <p class="menu-description">Curated selection of red, white, and rosé wines</p>
+                                <span class="menu-price">$12-28</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="beverage2">
+                            <div class="menu-item-content">
+                                <h3>Craft Cocktails</h3>
+                                <p class="menu-description">Signature cocktails crafted by our mixologists</p>
+                                <span class="menu-price">$15</span>
+                            </div>
+                        </div>
+                        <div class="menu-item" data-dish="beverage3">
+                            <div class="menu-item-content">
+                                <h3>Artisan Coffee</h3>
+                                <p class="menu-description">Espresso, cappuccino, or French press</p>
+                                <span class="menu-price">$6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Savoria Restaurant. All rights reserved.</p>
+            <p>123 Gourmet Street, Culinary District</p>
+        </div>
+    </footer>
+
+    <script type="module" src="menu-3d.js"></script>
+</body>
+</html>
